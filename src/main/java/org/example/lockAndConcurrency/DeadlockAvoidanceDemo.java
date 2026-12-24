@@ -1,9 +1,9 @@
 package org.example.lockAndConcurrency;
 
-import java.util.concurrent.TimeUnit;
 import java.util.concurrent.locks.ReentrantLock;
 
 public class DeadlockAvoidanceDemo {
+    /*
     private static final ReentrantLock lockA = new ReentrantLock();
     private static final ReentrantLock lockB = new ReentrantLock();
 
@@ -45,4 +45,6 @@ public class DeadlockAvoidanceDemo {
             }
         }
     }
+    */
+
 }
